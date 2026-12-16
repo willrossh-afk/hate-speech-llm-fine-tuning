@@ -1,0 +1,15 @@
+# Identified by static inspection. Historical versions were not verified.
+datasets
+ipython
+lightgbm
+matplotlib
+numpy
+pandas
+peft
+safetensors
+scikit-learn
+scipy
+snowballstemmer
+threadpoolctl
+torch
+transformers
